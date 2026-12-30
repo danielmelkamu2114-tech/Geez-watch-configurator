@@ -14,9 +14,15 @@ import * as THREE from 'three'
 import { RectAreaLightHelper } from 'three-stdlib'
 import { RectAreaLightUniformsLib } from 'three-stdlib'
 import { useEffect } from 'react'
-import { Lightformer } from '@react-three/drei'
-import { useThree } from '@react-three/fiber'
+import { Blue } from './Blue'
 
+import { useThree } from '@react-three/fiber'
+import { Lightformer } from '@react-three/drei'
+
+
+
+import { The_cap } from './The-cap'
+import { Black } from './Black'
 
 
 
@@ -110,6 +116,7 @@ useHelper(rectLightRef1, RectAreaLightHelper, 'cyan')
 
         <group ref={modelref} scale={responsiveScale} position={[0,-70,0]}  rotation={[3,2,0.4]}>
             <Watch_model />
+            {/* <Black/> */}
         </group>
     </>
   )
